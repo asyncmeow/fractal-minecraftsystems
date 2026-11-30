@@ -42,10 +42,9 @@ date. To hold a mod back without deleting it, list its metafile in `modpack/.pac
 
 ## Workarounds
 
-- `modpack/kubejs/data/peripheralworks/computercraft/{turtle,pocket}_upgrade/ae2_wireless_*.json`
-  disable UnlimitedPeripheralWorks' AE2 wireless terminal upgrades with a `neoforge:false`
-  condition. UPW 1.9.2 only accepts a *linked* terminal for them, but CC: Tweaked 1.122 builds a
-  default (unlinked) turtle/pocket computer for every upgrade when filling its creative tab, which
-  crashes the server on world load. Delete those files once UPW fixes it.
+- `cc-tweaked` is pinned to 1.120.2: 1.121.0 started rejecting turtle/pocket upgrades whose default
+  item fails the upgrade's own `isItemSuitable` check. Several UnlimitedPeripheralWorks 1.9.2 upgrades
+  (AE2 wireless terminals, Ars Nouveau tomes) fail it, which crashes the server on world load.
+  Unpin once UPW releases a fix.
 - `power-grid` (Create: Power Grid) is pinned to 0.6.0.1: 0.6.2 needs TFMG 1.3, which isn't published for 1.21.1.
 - `sodium` is pinned to 0.8.14-beta.2: beta.3 refuses the Veil 4.3.2 that Sable bundles.
