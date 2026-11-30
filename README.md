@@ -39,3 +39,13 @@ packwiz serve                  # test locally at http://localhost:8080/pack.toml
 
 Commit the updated `index.toml` and `pack.toml` along with your changes. CI fails if the index is out of
 date. To hold a mod back without deleting it, list its metafile in `modpack/.packwizignore`.
+
+## Workarounds
+
+- `modpack/kubejs/data/peripheralworks/computercraft/{turtle,pocket}_upgrade/ae2_wireless_*.json`
+  disable UnlimitedPeripheralWorks' AE2 wireless terminal upgrades with a `neoforge:false`
+  condition. UPW 1.9.2 only accepts a *linked* terminal for them, but CC: Tweaked 1.122 builds a
+  default (unlinked) turtle/pocket computer for every upgrade when filling its creative tab, which
+  crashes the server on world load. Delete those files once UPW fixes it.
+- `power-grid` (Create: Power Grid) is pinned to 0.6.0.1: 0.6.2 needs TFMG 1.3, which isn't published for 1.21.1.
+- `sodium` is pinned to 0.8.14-beta.2: beta.3 refuses the Veil 4.3.2 that Sable bundles.

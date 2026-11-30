@@ -5,6 +5,22 @@ file = "kubejs/data/fractalmc/delvefold/ore_profiles/fractal_mining.json"
 hash = "e4dd111f198e176b1ee5a92d815171ff250840da9586048c1c4d08a45f6a0e24"
 
 [[files]]
+file = "kubejs/data/peripheralworks/computercraft/pocket_upgrade/ae2_wireless_crafting_terminal.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/peripheralworks/computercraft/pocket_upgrade/ae2_wireless_terminal.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/peripheralworks/computercraft/turtle_upgrade/ae2_wireless_crafting_terminal.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/peripheralworks/computercraft/turtle_upgrade/ae2_wireless_terminal.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
 file = "kubejs/server_scripts/per_player_f3.js"
 hash = "243b61a474e2d07bd102bb5a9eccf667a071d9279bfae4efadda6b93b9bf0199"
 
