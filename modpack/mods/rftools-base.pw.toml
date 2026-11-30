@@ -1,0 +1,13 @@
+name = "RFTools Base"
+filename = "rftoolsbase-1.21-6.0.13.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hIO8IsD8/versions/QpLb7gIs/rftoolsbase-1.21-6.0.13.jar"
+hash-format = "sha512"
+hash = "8f377a3301f4fb0a9c49329a3e4eb724835715396914afb325dd6a9c0188fd816f4b7408541ec17bb2b1a4e21cc802fe6f1142a2d7907b2fecebad5462d7dd37"
+
+[update]
+[update.modrinth]
+mod-id = "hIO8IsD8"
+version = "QpLb7gIs"

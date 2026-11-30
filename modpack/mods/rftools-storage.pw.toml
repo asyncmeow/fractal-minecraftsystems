@@ -1,0 +1,13 @@
+name = "RFTools Storage"
+filename = "rftoolsstorage-1.21-6.0.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tx4M6qRg/versions/HLsY4iCW/rftoolsstorage-1.21-6.0.6.jar"
+hash-format = "sha512"
+hash = "0c13078f0644dd1cdca3f4c2bc0e6eb1044dc6b2231ec9cd2c0323fb9e4ac080b7169f32560cdea54b695663680da3df3c34e5ee152351d0681dd2fc00bb3156"
+
+[update]
+[update.modrinth]
+mod-id = "tx4M6qRg"
+version = "HLsY4iCW"

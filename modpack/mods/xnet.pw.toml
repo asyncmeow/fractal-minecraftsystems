@@ -1,0 +1,13 @@
+name = "XNet"
+filename = "xnet-1.21-7.0.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iu1jkWqa/versions/us7sbS27/xnet-1.21-7.0.9.jar"
+hash-format = "sha512"
+hash = "4945a54cc7b2d5985959bb0c29610ac5ad0ce0cb76e39685fe5657e95dfc3fd69e1248489fc450e770e2de181b6cdbd5634dd9d68b88d6e026f37410383362dd"
+
+[update]
+[update.modrinth]
+mod-id = "iu1jkWqa"
+version = "us7sbS27"

@@ -1,0 +1,13 @@
+name = "Applied Quantum Inscriber"
+filename = "applied_quantum_inscriber-2.3.3-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tiQVyZMF/versions/oAyWCG54/applied_quantum_inscriber-2.3.3-1.21.1.jar"
+hash-format = "sha512"
+hash = "ce6d4d4753d318ec2526edf3e027a40ae7c3ea839ff7d6c1c49544c3893d081d98113fd19214bb7b0a1c10a1729f0bf74729a46a039b8e6c2bca641771d278cd"
+
+[update]
+[update.modrinth]
+mod-id = "tiQVyZMF"
+version = "oAyWCG54"

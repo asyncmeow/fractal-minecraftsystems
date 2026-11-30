@@ -1,0 +1,15 @@
+name = "Solidcore"
+filename = "solidcore-neoforge-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/asyncmeow/solidcore/releases/download/v0.1.0/solidcore-neoforge-0.1.0.jar"
+hash-format = "sha256"
+hash = "ef54951bc66a2164cdbe5b6251c06a07f3dd727c9571c9b07e012dff13b1a943"
+
+[update]
+[update.github]
+branch = "main"
+regex = "^solidcore-neoforge-.*\\.jar$"
+slug = "asyncmeow/solidcore"
+tag = "v0.1.0"

@@ -1,0 +1,61 @@
+name: Publish pack
+
+# Checks that the packwiz index is up to date, then publishes modpack/ to GitHub Pages.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+          cache: false
+
+      - name: Install packwiz
+        # Pinned to a known commit; bump deliberately.
+        run: go install github.com/packwiz/packwiz@170b22d785959dda5876b54b7f16e1b807a57fb6
+
+      - name: Check the index is up to date
+        working-directory: modpack
+        run: |
+          packwiz refresh
+          if ! git diff --exit-code -- index.toml pack.toml; then
+            echo "::error::index.toml is out of date. Run 'packwiz refresh' in modpack/ and commit the result."
+            exit 1
+          fi
+
+      - uses: actions/configure-pages@v6
+        if: github.event_name != 'pull_request'
+
+      - uses: actions/upload-pages-artifact@v5
+        if: github.event_name != 'pull_request'
+        with:
+          path: modpack
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

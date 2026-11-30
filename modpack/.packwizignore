@@ -1,0 +1,3 @@
+# Files packwiz should not include in the pack index (gitignore syntax).
+# To hold a mod back without deleting it, list its metafile here,
+# e.g. mods/some-mod.pw.toml, then run `packwiz refresh`.

@@ -1,0 +1,13 @@
+name = "Delvefold: Mining Worlds"
+filename = "delvefold-1.21.1-1.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f404648358db9704b6e24f2616ea6967fc5eda4b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8578899
+project-id = 1632706

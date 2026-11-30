@@ -1,0 +1,13 @@
+name = "Pocket Storage"
+filename = "pocket_storage-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Vt81aed3/versions/GM6yJ2AR/pocket_storage-1.0.2.jar"
+hash-format = "sha512"
+hash = "5b6f9d6f5c3cd028f54319906e8cca44e4d3c5d416b953c97f79d9a88ad946aa06e66a6d8fdb55b889ecbd1c85ca763f8e2374120fa5ff03509704bb06dd2f94"
+
+[update]
+[update.modrinth]
+mod-id = "Vt81aed3"
+version = "GM6yJ2AR"

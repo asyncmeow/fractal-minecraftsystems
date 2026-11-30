@@ -1,0 +1,13 @@
+name = "Forgeweave"
+filename = "forgeweave-1.0.11.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lVdUPPLr/versions/7cWAIT8X/forgeweave-1.0.11.jar"
+hash-format = "sha512"
+hash = "684f37a8a4aa4679bf5883e48b4342f89e192a25f20c00fe2682144d8aa639a35a6778236e1f398244298fa1e1f89a119eb29cb31bf6e0e3c8214e784cdf9b83"
+
+[update]
+[update.modrinth]
+mod-id = "lVdUPPLr"
+version = "7cWAIT8X"

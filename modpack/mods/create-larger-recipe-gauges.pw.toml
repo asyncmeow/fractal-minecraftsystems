@@ -1,0 +1,13 @@
+name = "Create: Larger Recipe Gauges"
+filename = "create_larger_recipe_gauges-neoforge-1.21.1-0.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dd361df8f41520f75d6a1feeaaa42d2bd1b452d1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9300718
+project-id = 1732421

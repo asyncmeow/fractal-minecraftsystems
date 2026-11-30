@@ -1,0 +1,13 @@
+name = "LogisticsNetwork"
+filename = "logisticsnetworks-1.21.1-1.16.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yJwXUwvS/versions/KcN8wTCp/logisticsnetworks-1.21.1-1.16.2.jar"
+hash-format = "sha512"
+hash = "499b3857106255570595b23643745d837151de91c81451157d93096c1e1d132807c0277cef42ac0828de88eca715b28c07f32a89d61bc53392bab7cc4f80bb88"
+
+[update]
+[update.modrinth]
+mod-id = "yJwXUwvS"
+version = "KcN8wTCp"

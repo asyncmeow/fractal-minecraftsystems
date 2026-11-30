@@ -1,0 +1,13 @@
+name = "RFTools Control"
+filename = "rftoolscontrol-1.21-8.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DQjhR62z/versions/8x48n6lM/rftoolscontrol-1.21-8.0.4.jar"
+hash-format = "sha512"
+hash = "106b5e0de2968a071a48b8e0cbe83fbc3a033b109b8e71167d9f67b55a17294fa029aafa7ce27f0d8ac4682b7aa9adfbb3756200c4c1c37ae4b1053484888b92"
+
+[update]
+[update.modrinth]
+mod-id = "DQjhR62z"
+version = "8x48n6lM"
