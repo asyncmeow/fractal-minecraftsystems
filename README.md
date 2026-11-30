@@ -47,4 +47,4 @@ date. To hold a mod back without deleting it, list its metafile in `modpack/.pac
   (AE2 wireless terminals, Ars Nouveau tomes) fail it, which crashes the server on world load.
   Unpin once UPW releases a fix.
 - `power-grid` (Create: Power Grid) is pinned to 0.6.0.1: 0.6.2 needs TFMG 1.3, which isn't published for 1.21.1.
-- `sodium` is pinned to 0.8.14-beta.2: beta.3 refuses the Veil 4.3.2 that Sable bundles.
+- `sodium` is pinned to 0.8.13: Sable 2.0.6 bundles Veil 4.3.2, which 0.8.14-beta.3 refuses to load with and whose Sodium fluid-renderer mixin fails on 0.8.14-beta.2.
