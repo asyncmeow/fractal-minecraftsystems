@@ -1,8 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
+file = "kubejs/data/delvefold/dimension/delve_flat.json"
+hash = "0ed792dbc223bba3c682243167b381a7f2d067c0c04326df8098dfc6c6bbb606"
+
+[[files]]
+file = "kubejs/data/delvefold/dimension/delve_flat_expansive.json"
+hash = "0ed792dbc223bba3c682243167b381a7f2d067c0c04326df8098dfc6c6bbb606"
+
+[[files]]
 file = "kubejs/data/fractalmc/delvefold/ore_profiles/fractal_mining.json"
-hash = "e4dd111f198e176b1ee5a92d815171ff250840da9586048c1c4d08a45f6a0e24"
+hash = "1219216515bf09e6b748bcfeed651c2d3d0341c31aa403807311f4a7223bba5a"
 
 [[files]]
 file = "kubejs/server_scripts/per_player_f3.js"

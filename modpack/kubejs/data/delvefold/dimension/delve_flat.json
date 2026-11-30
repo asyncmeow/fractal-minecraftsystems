@@ -1,0 +1,21 @@
+{
+  "type": "delvefold:delve_flat",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "delvefold:mining_flat",
+      "features": true,
+      "lakes": false,
+      "layers": [
+        { "block": "minecraft:bedrock", "height": 1 },
+        { "block": "minecraft:end_stone", "height": 64 },
+        { "block": "minecraft:netherrack", "height": 64 },
+        { "block": "minecraft:deepslate", "height": 64 },
+        { "block": "minecraft:stone", "height": 60 },
+        { "block": "minecraft:dirt", "height": 3 },
+        { "block": "minecraft:grass_block", "height": 1 }
+      ],
+      "structure_overrides": ["delvefold:mining_landmarks"]
+    }
+  }
+}
