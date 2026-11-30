@@ -1,13 +1,13 @@
 name = "RFTools Dimensions"
-filename = "rftoolsdim-1.21-12.0.4.jar"
+filename = "rftoolsdim-1.21-12.1.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/N4D9AicU/versions/40u98jc1/rftoolsdim-1.21-12.0.4.jar"
+url = "https://cdn.modrinth.com/data/N4D9AicU/versions/hVNwerEK/rftoolsdim-1.21-12.1.1.jar"
 hash-format = "sha512"
-hash = "060577f1d7c485f12c61dc35ec2dea686e855d92c06114f4c506e34fdb0399ef2cd6e7f7b7e92e9a09862fb9035cf8d08f1338ec87c1164a001855f46bde250e"
+hash = "e8ccffe7474e7597d5cd961217be0f848d650ea4688eb412d0c9a33e57fff8a2b0c781545a4ba3da6c56fe4c229988c97b971331204275a009e82b31966c092a"
 
 [update]
 [update.modrinth]
 mod-id = "N4D9AicU"
-version = "40u98jc1"
+version = "hVNwerEK"

@@ -1,13 +1,13 @@
 name = "Little Big Redstone"
-filename = "little-big-redstone-1.9.14-1.21.1.jar"
+filename = "little-big-redstone-1.9.15-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/cdz2XZgU/versions/zbLE0iKe/little-big-redstone-1.9.14-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/cdz2XZgU/versions/bhXEoOF9/little-big-redstone-1.9.15-1.21.1.jar"
 hash-format = "sha512"
-hash = "0f9bb012e0715642747aa737dd828ad39ca5eea4c264043369c365665c839eb333b59609cef2ffc0108358216f08b41f75b6a0601d66f879805356b12408dd2c"
+hash = "6d104ac9a8773a4f8c175c81b8bb5b925419e7ec9bb7c7974a69eb5b13369f50c6be22b73b2fbf109fbedf60507ff1337bccf01a8379c4c755948a36f46757eb"
 
 [update]
 [update.modrinth]
 mod-id = "cdz2XZgU"
-version = "zbLE0iKe"
+version = "bhXEoOF9"
