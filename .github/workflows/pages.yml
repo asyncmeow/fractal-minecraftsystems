@@ -39,12 +39,22 @@ jobs:
           fi
 
       - uses: actions/configure-pages@v6
+        id: pages
         if: github.event_name != 'pull_request'
+
+      - name: Stage site and build Prism instance zip
+        env:
+          # PRs don't deploy, so they build the zip against the default Pages URL just to test the script.
+          BASE_URL: ${{ steps.pages.outputs.base_url || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+          ZIP_NAME: ${{ github.event.repository.name }}-prism.zip
+        run: |
+          cp -r modpack _site
+          python3 scripts/build-prism-instance.py --pack-url "$BASE_URL/pack.toml" --out "_site/$ZIP_NAME"
 
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request'
         with:
-          path: modpack
+          path: _site
 
   deploy:
     if: github.event_name != 'pull_request'

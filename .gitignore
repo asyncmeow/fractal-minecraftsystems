@@ -2,3 +2,5 @@
 # packwiz-installer / local test instance leftovers
 packwiz-installer*.jar
 packwiz.json
+_site/
+dist/

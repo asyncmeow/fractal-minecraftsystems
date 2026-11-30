@@ -11,8 +11,13 @@ https://asyncmeow.github.io/fractal-minecraftsystems/pack.toml
 
 ## Installing
 
-Use [packwiz-installer](https://packwiz.infra.link/tutorials/installing/packwiz-installer/) with the URL
-above. In Prism Launcher, add this as the instance's pre-launch command (with
+**Prism Launcher:** download
+[fractal-minecraftsystems-prism.zip](https://asyncmeow.github.io/fractal-minecraftsystems/fractal-minecraftsystems-prism.zip)
+and drag it into Prism (or Add Instance → Import). The first launch downloads every mod; later launches pick
+up pack updates automatically. CI rebuilds the zip from `modpack/pack.toml` on every push.
+
+**Setting it up by hand:** use [packwiz-installer](https://packwiz.infra.link/tutorials/installing/packwiz-installer/)
+with the URL above. In Prism, add this as the instance's pre-launch command (with
 `packwiz-installer-bootstrap.jar` in the instance's `minecraft` folder):
 
 ```
