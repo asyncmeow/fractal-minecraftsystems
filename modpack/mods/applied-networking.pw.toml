@@ -1,0 +1,15 @@
+name = "Applied Networking"
+filename = "appliednetworking-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/asyncmeow/applied-networking/releases/download/v1.0.0/appliednetworking-1.0.0.jar"
+hash-format = "sha256"
+hash = "e97261b108a4811ba4815f0eac1db657cb7c5b2c08c0060b843bb8a3b2c7cb2c"
+
+[update]
+[update.github]
+branch = "main"
+regex = "^appliednetworking-.*\\.jar$"
+slug = "asyncmeow/applied-networking"
+tag = "v1.0.0"

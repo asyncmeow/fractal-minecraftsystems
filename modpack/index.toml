@@ -81,6 +81,11 @@ hash = "bd25db756e368a27d83240e4345e4cc26d0237943ef0ca56603db1de4e0818f3"
 metafile = true
 
 [[files]]
+file = "mods/applied-networking.pw.toml"
+hash = "47a5a0586c04e29769403a066c275e7db2900b8f694a78054e46c4c552f6555e"
+metafile = true
+
+[[files]]
 file = "mods/applied-quantum-inscriber.pw.toml"
 hash = "202982da096bfc90b99f2d06180b71bfe323fb86794b897c7adbf533d52a3612"
 metafile = true
