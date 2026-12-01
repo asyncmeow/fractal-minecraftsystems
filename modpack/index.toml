@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "kubejs/client_scripts/hide_ender_modem.js"
+hash = "dd9948d7e9de2f2aa31400cc65c1902f7e0e8b449c70def8119cc404730ed319"
+
+[[files]]
 file = "kubejs/data/delvefold/dimension/delve_flat.json"
 hash = "0ed792dbc223bba3c682243167b381a7f2d067c0c04326df8098dfc6c6bbb606"
 
@@ -15,6 +19,10 @@ hash = "1219216515bf09e6b748bcfeed651c2d3d0341c31aa403807311f4a7223bba5a"
 [[files]]
 file = "kubejs/server_scripts/per_player_f3.js"
 hash = "243b61a474e2d07bd102bb5a9eccf667a071d9279bfae4efadda6b93b9bf0199"
+
+[[files]]
+file = "kubejs/server_scripts/remove_ender_modem.js"
+hash = "9c93e552a7a9ff536d005c5dbf35eb071342713d5b2255a7fb430c783c74cc5c"
 
 [[files]]
 file = "kubejs/server_scripts/remove_undying_modules.js"
