@@ -22,7 +22,7 @@ hash = "243b61a474e2d07bd102bb5a9eccf667a071d9279bfae4efadda6b93b9bf0199"
 
 [[files]]
 file = "kubejs/server_scripts/remove_ender_modem.js"
-hash = "9c93e552a7a9ff536d005c5dbf35eb071342713d5b2255a7fb430c783c74cc5c"
+hash = "cf3a733f649b6e84db42a54cbe2d27adacd481658101ba639b12e74198ec3c5d"
 
 [[files]]
 file = "kubejs/server_scripts/remove_undying_modules.js"
