@@ -77,6 +77,11 @@ overworld("tfmg_lithium", pair("tfmg:lithium_ore", "tfmg:deepslate_lithium_ore")
 overworld("mysticalagriculture_inferium", pair("mysticalagriculture:inferium_ore", "mysticalagriculture:deepslate_inferium_ore"), [band("main", 8, 16, -32, 64)])
 overworld("mysticalagriculture_prosperity", pair("mysticalagriculture:prosperity_ore", "mysticalagriculture:deepslate_prosperity_ore"), [band("main", 8, 12, -60, 24)])
 overworld("draconicevolution_draconium", pair("draconicevolution:overworld_draconium_ore", "draconicevolution:deepslate_draconium_ore"), [band("deep", 8, 0.1, -64, -48)])
+# Forgeweave Track B overworld ores (single host block each, as in Forgeweave's own features)
+overworld("forgeweave_hardcinder", [tgt("forgeweave:hardcinder_ore", DEEP)], [band("main", 4, 4, -48, 16)])
+overworld("forgeweave_voltcinder", [tgt("forgeweave:voltcinder_ore", DEEP)], [band("main", 4, 2, -64, -48)])
+overworld("forgeweave_resonite", [tgt("forgeweave:resonite_ore", DEEP)], [band("main", 4, 3, -64, -16)])
+overworld("forgeweave_starfall_stone", [tgt("forgeweave:starfall_stone_ore", STONE)], [band("main", 3, 2, 62, 90)])
 
 # Cavern/Wild have no nether or end layers: place those materials in stone/deepslate there
 R.append(rule("minecraft_nether_quartz", [tgt("minecraft:nether_quartz_ore", STONE)], [band("main", 14, 16, 0, 76)], OW_MODES))
@@ -92,6 +97,13 @@ nether("bigreactors_benitoite_flat", [tgt("bigreactors:benitoite_ore", NETHER)],
 nether("occultism_iesnium_flat", [tgt("occultism:iesnium_ore_natural", NETHER)], [tri("main", 3, 3, 0, 128, 64)])
 nether("mysticalagradditions_nether_inferium_flat", [tgt("mysticalagradditions:nether_inferium_ore", NETHER)], [band("main", 8, 16, 10, 100)])
 nether("mysticalagradditions_nether_prosperity_flat", [tgt("mysticalagradditions:nether_prosperity_ore", NETHER)], [band("main", 8, 12, 10, 100)])
+# Forgeweave: cobalt/ardite are two features of (rate+1)//2 veins each (rate 20 by default); the rest are fixed counts
+nether("forgeweave_cobalt_flat", [tgt("forgeweave:cobalt_ore", NETHER)], [band("main", 5, 10, 0, 127), band("band", 5, 10, 32, 95)])
+nether("forgeweave_ardite_flat", [tgt("forgeweave:ardite_ore", NETHER)], [band("main", 5, 10, 0, 127), band("band", 5, 10, 32, 95)])
+nether("forgeweave_brimspar_flat", [tgt("forgeweave:brimspar_ore", NETHER)], [band("main", 4, 3, 0, 127)])
+nether("forgeweave_fulmenite_flat", [tgt("forgeweave:fulmenite_ore", NETHER)], [band("main", 5, 6, 10, 108)])
+nether("forgeweave_murkiron_flat", [tgt("forgeweave:murkiron_ore", NETHER)], [band("main", 4, 3, 8, 64)])
+nether("forgeweave_warspar_flat", [tgt("forgeweave:warspar_ore", NETHER)], [band("main", 4, 2, 0, 120)])
 
 # Flat: end layer (native end heights, scaled into end stone -63..0)
 end("draconicevolution_end_draconium_flat", [tgt("draconicevolution:end_draconium_ore", END)], [band("main", 8, 3, 0, 70)])
@@ -99,6 +111,10 @@ end("bigreactors_anglesite_flat", [tgt("bigreactors:anglesite_ore", END)], [band
 end("oritech_end_platinum_flat", [tgt("oritech:endstone_platinum_ore", END)], [band("main", 5, 10, 0, 128, air=0.3)])
 end("mysticalagradditions_end_inferium_flat", [tgt("mysticalagradditions:end_inferium_ore", END)], [band("main", 8, 16, 10, 100)])
 end("mysticalagradditions_end_prosperity_flat", [tgt("mysticalagradditions:end_prosperity_ore", END)], [band("main", 8, 12, 10, 100)])
+end("forgeweave_duskspar_flat", [tgt("forgeweave:duskspar_ore", END)], [band("main", 4, 3, 32, 56)])
+end("forgeweave_nightshale_flat", [tgt("forgeweave:nightshale_ore", END)], [band("main", 4, 3, 44, 72)])
+end("forgeweave_hollowstone_flat", [tgt("forgeweave:hollowstone_ore", END)], [band("main", 4, 2, 0, 96)])
+end("forgeweave_voidglass_flat", [tgt("forgeweave:voidglass_ore", END)], [band("main", 3, 1, 0, 128)])
 
 doc = {"schema_version": base["schema_version"], "revision": 0, "profile": "fractal_mining", "rules": R}
 json.dump(doc, open(out, 'w'), indent=2); open(out, 'a').write('\n')

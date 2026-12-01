@@ -3376,6 +3376,322 @@
       ]
     },
     {
+      "id": "forgeweave_hardcinder",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "cavern",
+        "wild"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:hardcinder_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "minecraft:deepslate_ore_replaceables",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 4,
+          "attempts_per_chunk": 4.0,
+          "distribution": "uniform",
+          "min_y": -48,
+          "max_y": 16,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
+      "id": "forgeweave_hardcinder_flat",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "flat"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:hardcinder_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "minecraft:deepslate_ore_replaceables",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 4,
+          "attempts_per_chunk": 4.0,
+          "distribution": "uniform",
+          "min_y": 81,
+          "max_y": 141,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
+      "id": "forgeweave_voltcinder",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "cavern",
+        "wild"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:voltcinder_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "minecraft:deepslate_ore_replaceables",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 4,
+          "attempts_per_chunk": 2.0,
+          "distribution": "uniform",
+          "min_y": -64,
+          "max_y": -48,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
+      "id": "forgeweave_voltcinder_flat",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "flat"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:voltcinder_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "minecraft:deepslate_ore_replaceables",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 4,
+          "attempts_per_chunk": 2.0,
+          "distribution": "uniform",
+          "min_y": 65,
+          "max_y": 81,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
+      "id": "forgeweave_resonite",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "cavern",
+        "wild"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:resonite_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "minecraft:deepslate_ore_replaceables",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 4,
+          "attempts_per_chunk": 3.0,
+          "distribution": "uniform",
+          "min_y": -64,
+          "max_y": -16,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
+      "id": "forgeweave_resonite_flat",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "flat"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:resonite_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "minecraft:deepslate_ore_replaceables",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 4,
+          "attempts_per_chunk": 3.0,
+          "distribution": "uniform",
+          "min_y": 65,
+          "max_y": 113,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
+      "id": "forgeweave_starfall_stone",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "cavern",
+        "wild"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:starfall_stone_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "minecraft:stone_ore_replaceables",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 3,
+          "attempts_per_chunk": 2.0,
+          "distribution": "uniform",
+          "min_y": 62,
+          "max_y": 90,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
+      "id": "forgeweave_starfall_stone_flat",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "flat"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:starfall_stone_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "minecraft:stone_ore_replaceables",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 3,
+          "attempts_per_chunk": 2.0,
+          "distribution": "uniform",
+          "min_y": 177,
+          "max_y": 202,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
       "id": "minecraft_nether_quartz",
       "enabled": true,
       "required": false,
@@ -3836,6 +4152,268 @@
       ]
     },
     {
+      "id": "forgeweave_cobalt_flat",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "flat"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:cobalt_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "c:netherracks",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 5,
+          "attempts_per_chunk": 10.0,
+          "distribution": "uniform",
+          "min_y": 1,
+          "max_y": 64,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        },
+        {
+          "id": "band",
+          "vein_size": 5,
+          "attempts_per_chunk": 10.0,
+          "distribution": "uniform",
+          "min_y": 17,
+          "max_y": 48,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
+      "id": "forgeweave_ardite_flat",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "flat"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:ardite_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "c:netherracks",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 5,
+          "attempts_per_chunk": 10.0,
+          "distribution": "uniform",
+          "min_y": 1,
+          "max_y": 64,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        },
+        {
+          "id": "band",
+          "vein_size": 5,
+          "attempts_per_chunk": 10.0,
+          "distribution": "uniform",
+          "min_y": 17,
+          "max_y": 48,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
+      "id": "forgeweave_brimspar_flat",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "flat"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:brimspar_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "c:netherracks",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 4,
+          "attempts_per_chunk": 3.0,
+          "distribution": "uniform",
+          "min_y": 1,
+          "max_y": 64,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
+      "id": "forgeweave_fulmenite_flat",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "flat"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:fulmenite_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "c:netherracks",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 5,
+          "attempts_per_chunk": 6.0,
+          "distribution": "uniform",
+          "min_y": 6,
+          "max_y": 54,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
+      "id": "forgeweave_murkiron_flat",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "flat"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:murkiron_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "c:netherracks",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 4,
+          "attempts_per_chunk": 3.0,
+          "distribution": "uniform",
+          "min_y": 5,
+          "max_y": 33,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
+      "id": "forgeweave_warspar_flat",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "flat"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:warspar_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "c:netherracks",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 4,
+          "attempts_per_chunk": 2.0,
+          "distribution": "uniform",
+          "min_y": 1,
+          "max_y": 60,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
       "id": "draconicevolution_end_draconium_flat",
       "enabled": true,
       "required": false,
@@ -4021,6 +4599,162 @@
           "distribution": "uniform",
           "min_y": -58,
           "max_y": -14,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
+      "id": "forgeweave_duskspar_flat",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "flat"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:duskspar_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "c:end_stones",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 4,
+          "attempts_per_chunk": 3.0,
+          "distribution": "uniform",
+          "min_y": -47,
+          "max_y": -35,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
+      "id": "forgeweave_nightshale_flat",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "flat"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:nightshale_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "c:end_stones",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 4,
+          "attempts_per_chunk": 3.0,
+          "distribution": "uniform",
+          "min_y": -41,
+          "max_y": -28,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
+      "id": "forgeweave_hollowstone_flat",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "flat"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:hollowstone_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "c:end_stones",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 4,
+          "attempts_per_chunk": 2.0,
+          "distribution": "uniform",
+          "min_y": -63,
+          "max_y": -16,
+          "peak_y": null,
+          "plateau_min_y": null,
+          "plateau_max_y": null,
+          "discard_on_air_exposure": 0.0,
+          "placement": "vein",
+          "province": null
+        }
+      ]
+    },
+    {
+      "id": "forgeweave_voidglass_flat",
+      "enabled": true,
+      "required": false,
+      "terrain_modes": [
+        "flat"
+      ],
+      "targets": [
+        {
+          "block": "forgeweave:voidglass_ore",
+          "block_tag": "",
+          "state": {},
+          "replace_tag": "c:end_stones",
+          "weight": 1
+        }
+      ],
+      "biomes": {
+        "include": [
+          "#delvefold:mining_biomes"
+        ],
+        "exclude": []
+      },
+      "bands": [
+        {
+          "id": "main",
+          "vein_size": 3,
+          "attempts_per_chunk": 1.0,
+          "distribution": "uniform",
+          "min_y": -63,
+          "max_y": 0,
           "peak_y": null,
           "plateau_min_y": null,
           "plateau_max_y": null,

@@ -14,7 +14,7 @@ hash = "0ed792dbc223bba3c682243167b381a7f2d067c0c04326df8098dfc6c6bbb606"
 
 [[files]]
 file = "kubejs/data/fractalmc/delvefold/ore_profiles/fractal_mining.json"
-hash = "1219216515bf09e6b748bcfeed651c2d3d0341c31aa403807311f4a7223bba5a"
+hash = "b46db62b69247c7113d1d124527d438372398c93375e2e25eb9cd06ad38f761c"
 
 [[files]]
 file = "kubejs/server_scripts/per_player_f3.js"
