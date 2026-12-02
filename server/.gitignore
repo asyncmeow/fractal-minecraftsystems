@@ -1,0 +1,4 @@
+# Server world, configs, mods and logs
+/data/
+# Local settings (see .env.example)
+/.env

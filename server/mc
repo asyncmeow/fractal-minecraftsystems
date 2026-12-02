@@ -1,0 +1,54 @@
+#!/usr/bin/env bash
+# Control the Solidcore server (Docker Compose + itzg/minecraft-server). Run ./mc help for commands.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+SERVICE=minecraft
+compose() { docker compose "$@"; }
+
+running() { [ -n "$(compose ps -q --status running "$SERVICE" 2>/dev/null)" ]; }
+need_running() { running || { echo "The server isn't running. Start it with: ./mc start" >&2; exit 1; }; }
+
+usage() {
+  cat <<'EOF'
+Usage: ./mc <command>
+
+  start          Start the server in the background (syncs the pack first)
+  stop           Stop the server, saving the world
+  restart        Stop and start again; picks up pack updates and .env changes
+  status         Show whether the server is running
+  logs [N]       Follow the server log, starting N lines back (default 100); Ctrl-C to stop watching
+  console        Interactive command prompt (RCON); type commands without "/", Ctrl-D to leave
+  cmd <command>  Run one server command, e.g. ./mc cmd say hello
+  attach         Attach to the raw server console. Leave with Ctrl-P Ctrl-Q; Ctrl-C STOPS THE SERVER
+  update         Pull the latest itzg/minecraft-server image and restart on it
+  down           Stop and remove the container (the world in ./data is kept)
+EOF
+}
+
+cmd=${1:-help}; shift || true
+case "$cmd" in
+  start)
+    [ -f .env ] || echo "No .env found; using compose.yml defaults (see .env.example)."
+    compose up -d
+    echo "Starting. Watch it boot with: ./mc logs"
+    ;;
+  stop)    compose stop ;;
+  restart) compose up -d --force-recreate; echo "Restarting. Watch it boot with: ./mc logs" ;;
+  status)  compose ps ;;
+  logs)    compose logs -f --tail="${1:-100}" "$SERVICE" ;;
+  console) need_running; compose exec "$SERVICE" rcon-cli ;;
+  cmd)
+    [ $# -gt 0 ] || { echo "Usage: ./mc cmd <command>" >&2; exit 1; }
+    need_running; compose exec "$SERVICE" rcon-cli "$@"
+    ;;
+  attach)
+    need_running
+    echo "Attached. Leave with Ctrl-P then Ctrl-Q. Ctrl-C will stop the server."
+    compose attach "$SERVICE"
+    ;;
+  update)  compose pull && compose up -d ;;
+  down)    compose down ;;
+  help|-h|--help) usage ;;
+  *) echo "Unknown command: $cmd" >&2; usage >&2; exit 1 ;;
+esac

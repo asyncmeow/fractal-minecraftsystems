@@ -24,6 +24,26 @@ with the URL above. In Prism, add this as the instance's pre-launch command (wit
 "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://asyncmeow.github.io/fractal-minecraftsystems/pack.toml
 ```
 
+## Running a server
+
+[`server/`](server/) runs a dedicated server with Docker
+([itzg/minecraft-server](https://docker-minecraft-server.readthedocs.io/)). It installs NeoForge and syncs the
+pack's server-side mods from the published `pack.toml` on every start. Copy the `server/` folder to the
+server machine, then:
+
+```
+cp .env.example .env    # optional: memory, port, ops, whitelist, MOTD...
+./mc start              # start in the background
+./mc logs               # follow the log (Ctrl-C stops watching, not the server)
+./mc console            # type server commands; ./mc cmd <command> runs one
+./mc restart            # pick up pack updates and .env changes
+./mc stop
+```
+
+`./mc help` lists everything. The world, configs and logs are in `server/data/`, which git ignores along
+with `.env`. When `pack.toml` moves to a new Minecraft or NeoForge version, update the defaults in
+`server/compose.yml` (or set `MC_VERSION` / `NEOFORGE_VERSION` in `.env`).
+
 ## Working on the pack
 
 Run packwiz from inside `modpack/`:
