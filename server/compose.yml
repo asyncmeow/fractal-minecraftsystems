@@ -1,0 +1,42 @@
+# Dedicated server for the Solidcore pack, using itzg/minecraft-server.
+# Put this file in its own folder on the server machine and run: docker compose up -d
+# World, configs and mods live in ./data next to this file.
+services:
+  minecraft:
+    image: itzg/minecraft-server:java21
+    container_name: solidcore
+    restart: unless-stopped
+    ports:
+      - "25565:25565"
+    volumes:
+      - ./data:/data
+    # Console access: docker attach solidcore (detach with Ctrl-P Ctrl-Q), or docker exec -it solidcore rcon-cli
+    stdin_open: true
+    tty: true
+    # Give the server time to save the world on docker compose down / restart
+    stop_grace_period: 2m
+    environment:
+      EULA: "TRUE"
+      TYPE: NEOFORGE
+      # Keep these two in sync with modpack/pack.toml [versions]
+      VERSION: "1.21.1"
+      NEOFORGE_VERSION: "21.1.268"
+      # Mods and configs are synced from the published pack on every start (server-side files only)
+      PACKWIZ_URL: https://asyncmeow.github.io/fractal-minecraftsystems/pack.toml
+
+      MEMORY: 8G
+      USE_AIKAR_FLAGS: "true"
+
+      MOTD: Solidcore
+      DIFFICULTY: normal
+      VIEW_DISTANCE: "10"
+      SIMULATION_DISTANCE: "8"
+      # Create contraptions, jetpacks and flight items get players kicked for "flying" otherwise
+      ALLOW_FLIGHT: "TRUE"
+      # Big modpacks can stall a tick for longer than the 60s watchdog during worldgen; don't kill the server for it
+      MAX_TICK_TIME: "-1"
+      # Comma-separated usernames to make operators on first start
+      # OPS: yourname
+      # Whitelist (comma-separated usernames); enforced once set
+      # WHITELIST: yourname,friend
+      # ENFORCE_WHITELIST: "TRUE"
