@@ -1,4 +1,4 @@
-# Fractal Minecraft Systems
+# fractal minecraftsystems
 
 A [packwiz](https://packwiz.infra.link/) modpack for Minecraft 1.21.1 on NeoForge 21.1.268, built around
 Create 6.0.10 and [Solidcore](https://github.com/asyncmeow/solidcore).

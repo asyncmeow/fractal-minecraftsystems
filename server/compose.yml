@@ -1,7 +1,7 @@
-# Dedicated server for the Solidcore pack, using itzg/minecraft-server.
+# Dedicated server for the fractal minecraftsystems pack, using itzg/minecraft-server.
 # Settings come from .env next to this file (copy .env.example); anything unset uses the default here.
 # Use ./mc to start, stop and talk to the server. World, configs and mods live in ./data.
-name: ${COMPOSE_PROJECT_NAME:-solidcore}
+name: ${COMPOSE_PROJECT_NAME:-fractal-minecraftsystems}
 
 services:
   minecraft:
@@ -29,7 +29,7 @@ services:
       USE_AIKAR_FLAGS: "true"
       TZ: ${TZ:-UTC}
 
-      MOTD: ${MOTD:-Solidcore}
+      MOTD: ${MOTD:-fractal minecraftsystems}
       DIFFICULTY: ${DIFFICULTY:-normal}
       MAX_PLAYERS: ${MAX_PLAYERS:-20}
       VIEW_DISTANCE: ${VIEW_DISTANCE:-10}

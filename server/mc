@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Control the Solidcore server (Docker Compose + itzg/minecraft-server). Run ./mc help for commands.
+# Control the fractal minecraftsystems server (Docker Compose + itzg/minecraft-server). Run ./mc help for commands.
 set -euo pipefail
 cd "$(dirname "$0")"
 
