@@ -1327,3 +1327,39 @@ metafile = true
 file = "mods/zerocore.pw.toml"
 hash = "c9013fc843c24ead9783e56a7d11f001f005d5ad30b161ea8d61e7aa46024767"
 metafile = true
+
+[[files]]
+file = "resourcepacks/cat-ear-turtles/assets/catturtles/textures/block/ear_inner.png"
+hash = "becb4ad6aaaaa88a614669a963d96a136c64c5e304cff3adffb0475e05a579e8"
+
+[[files]]
+file = "resourcepacks/cat-ear-turtles/assets/computercraft/models/block/turtle_base.json"
+hash = "8526ce2ed34252ed6f28d3b7c1852757d36956da2518f27044d4e19ce6192b93"
+
+[[files]]
+file = "resourcepacks/cat-ear-turtles/assets/computercraft/models/block/turtle_colour.json"
+hash = "df75939aa1834e3303e981067ebadfb3c09ce0813670c3d7b6b8aa885fb6f3bc"
+
+[[files]]
+file = "resourcepacks/cat-ear-turtles/assets/computercraft/textures/block/turtle_advanced_front.png"
+hash = "4c1cce5e433a433b371df4b72a8639ab0322c9223d699c7b1e7f322eabb87a5e"
+
+[[files]]
+file = "resourcepacks/cat-ear-turtles/assets/computercraft/textures/block/turtle_colour_body_front.png"
+hash = "5603fbfac4aef6d911133dfc67aa6474ffae191b3cd97d16040f097719cecd22"
+
+[[files]]
+file = "resourcepacks/cat-ear-turtles/assets/computercraft/textures/block/turtle_colour_frame_front.png"
+hash = "45e5295e694ed0d519c9316060387204abf89de3e6f81efef219af1075854807"
+
+[[files]]
+file = "resourcepacks/cat-ear-turtles/assets/computercraft/textures/block/turtle_normal_front.png"
+hash = "6a4e3b684d1012624b3bd1c7470184fd9eb854ba952ac323263f6cb5856cc134"
+
+[[files]]
+file = "resourcepacks/cat-ear-turtles/pack.mcmeta"
+hash = "c95b89067fe0b4338ec91e359432f820379bddf4c20c9eb2b89f2952b3ac9b26"
+
+[[files]]
+file = "resourcepacks/cat-ear-turtles/pack.png"
+hash = "84b71787dbe309384aff786aa3c56e6da085759401535597d097eff54618e051"

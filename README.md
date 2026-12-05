@@ -24,6 +24,14 @@ with the URL above. In Prism, add this as the instance's pre-launch command (wit
 "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://asyncmeow.github.io/fractal-minecraftsystems/pack.toml
 ```
 
+## Resource packs
+
+- **Cat Ear Turtles** (`modpack/resourcepacks/cat-ear-turtles/`) gives CC: Tweaked turtles cat ears (in their own
+  colour, with pink insides) and a face (dot eyes and a ":3" mouth in place of the drive slot). Covers normal, advanced
+  and dyed turtles. It replaces CC's `turtle_base` and `turtle_colour` block models and the turtle front textures
+  (all from CC: Tweaked 1.120.2; the textures are made by `scripts/make-turtle-faces.py`), so re-check it after a
+  CC update. Enable it in Options → Resource Packs.
+
 ## Running a server
 
 [`server/`](server/) runs a dedicated server with Docker
