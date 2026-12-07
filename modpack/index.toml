@@ -458,6 +458,11 @@ hash = "540a2bd156c2bc684915b3b58859ab90fa73233449fa39fb8f051055b6ed4757"
 metafile = true
 
 [[files]]
+file = "mods/easy-villagers.pw.toml"
+hash = "0bdddcb5c48cb5fb1fee738a7dcf0d06bcdaa95c6ec3e2ac85cc87ecad2d26ce"
+metafile = true
+
+[[files]]
 file = "mods/elytra-slot.pw.toml"
 hash = "9e2b351f3cabb1252259f5383e6f2fec3e3d90534dbecddef4ed183eba42f35a"
 metafile = true
